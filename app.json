@@ -1,7 +1,7 @@
 {
   "expo": {
     "name": "FINDME",
-    "slug": "findme-mobile-8kga0cm7",
+    "slug": "findme",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
@@ -16,7 +16,7 @@
     },
     "android": {
       "adaptiveIcon": {
-        "foregroundImage": "./assets/images/icon.png",
+        "foregroundImage": "./assets/images/adaptive-icon.png",
         "backgroundColor": "#ffffff"
       },
       "package": "com.blink.expostarter"
@@ -63,7 +63,9 @@
       "router": {
         "origin": false
       },
-      "eas": {}
+      "eas": {
+        "projectId": "your-project-id-here"
+      }
     }
   }
 }

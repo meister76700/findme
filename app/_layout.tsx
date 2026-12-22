@@ -38,7 +38,6 @@ export default function RootLayout() {
             <WebStyleReset />
             <Stack screenOptions={{ headerShown: false }}>
               <Stack.Screen name="index" />
-              <Stack.Screen name="(tabs)" />
               <Stack.Screen name="create" />
               <Stack.Screen name="join" />
               <Stack.Screen name="lobby/[id]" />
